@@ -1,0 +1,13 @@
+semcon-website/
+│
+├── index.html
+├── about.html
+├── services.html
+├── projects.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+└── images/
+    └── hero.jpg   (use your existing profile image)
